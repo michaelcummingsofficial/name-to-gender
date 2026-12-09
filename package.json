@@ -1,6 +1,6 @@
 {
 	"name": "name-to-gender",
-	"version": "1.1.0",
+	"version": "1.1.1",
 	"description": "Guess gender from a first name using US Social Security data. Returns a probability and the raw birth counts, with zero dependencies.",
 	"homepage": "https://github.com/michaelcummingsofficial/name-to-gender#readme",
 	"type": "module",
@@ -69,16 +69,16 @@
 	"license": "MIT",
 	"packageManager": "pnpm@11.20.0",
 	"devDependencies": {
-		"@types/node": "^26.6.5",
-		"@typescript-eslint/parser": "^8.72.0",
-		"eslint": "^10.13.0",
-		"eslint-plugin-import-x": "^4.17.1",
+		"@types/node": "^26.6.11",
+		"@typescript-eslint/parser": "^8.75.0",
+		"eslint": "^10.16.0",
+		"eslint-plugin-import-x": "^4.19.0",
 		"jiti": "^2.7.0",
-		"prettier": "^3.9.10",
+		"prettier": "^3.10.2",
 		"prettier-plugin-organize-imports": "^4.3.0",
 		"tsup": "^9.0.0",
 		"tsx": "^4.23.15",
 		"typescript": "^6.0.3",
-		"vitest": "^5.0.5"
+		"vitest": "^5.1.2"
 	}
 }
